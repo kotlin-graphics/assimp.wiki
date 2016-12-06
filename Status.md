@@ -55,14 +55,40 @@
    - [ ] importer
       - [ ] with extention, 80%
       - [ ] extention-less
-   - [ ] exporter
 - md5:
    - [ ] importer
       - [ ] with extention
       - [ ] extention-less
-   - [ ] exporter
 - fbx:
    - [ ] importer
       - [ ] with extention
       - [ ] extention-less
-   - [ ] exporter
+
+
+# Post-processing:
+- [ ] CalcTangentSpace
+- [ ] JoinIdenticalVertices
+- [ ] MakeLeftHanded
+- [ ] Triangulate
+- [ ] RemoveComponent
+- [ ] GenNormals
+- [ ] GenSmoothNormals
+- [ ] SplitLargeMeshes
+- [ ] PreTransformVertices
+- [ ] LimitBoneWeights
+- [ ] ValidateDataStructure, 70%
+- [ ] ImproveCacheLocality
+- [ ] RemoveRedundantMaterials
+- [ ] FixInfacingNormals
+- [ ] SortByPType
+- [ ] FindDegenerates
+- [ ] FindInvalidData
+- [ ] GenUVCoords
+- [ ] TransformUVCoords
+- [ ] FindInstances
+- [ ] OptimizeMeshes
+- [ ] OptimizeGraph
+- [ ] FlipUVs
+- [ ] FlipWindingOrder
+- [ ] SplitByBoneCount
+- [ ] Debone
