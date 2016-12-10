@@ -32,10 +32,7 @@
    - [ ] exporter
 - obj, Wavefront
    - [ ] importer
-      -  [ ] with extention
-           - [x] geometric data
-           - [x] material data without texture
-           - [ ] material data with texture
+      - [x] with extention
       - [ ] extention-less
    - [ ] exporter
 
