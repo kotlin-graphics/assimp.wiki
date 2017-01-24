@@ -38,7 +38,7 @@
 
 - ply:
    - [ ] importer
-      - [ ] with extention
+      - [x] with extention
       - [ ] extention-less
    - [ ] exporter
 
