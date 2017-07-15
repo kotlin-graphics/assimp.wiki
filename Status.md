@@ -3,13 +3,17 @@
 - Entities:
 
    - [x] AiFace
-   - [ ] AiBone, 90%
+   - [x] AiBone
    - [x] AiVertexWeight
    - [x] AiPrimitiveType
    - [x] AiAnimMesh
    - [x] AiMesh
-   - [ ] AiNode, 70%
-   - [ ] AiScene, 70%
+   - [x] AiNode
+   - [x] AiScene
+   - [x] AiNodeAnim
+   - [x] AiMeshAnim
+   - [x] AiMeshMorphAnim
+   - [x] AiAnimation
    - Material:
       - [x] AiTextureOp
       - [x] AiTextureMapMode
@@ -25,6 +29,9 @@
 
 # Formats:
 
+- assbin:
+   - [x] importer
+   - [ ] exporter
 - stl:
    - [ ] importer
       - [x] with extention
