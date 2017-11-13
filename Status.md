@@ -80,7 +80,7 @@
 - [ ] SplitLargeMeshes
 - [ ] PreTransformVertices
 - [ ] LimitBoneWeights
-- [ ] ValidateDataStructure, 70%
+- [x] ValidateDataStructure
 - [ ] ImproveCacheLocality
 - [ ] RemoveRedundantMaterials
 - [ ] FixInfacingNormals
