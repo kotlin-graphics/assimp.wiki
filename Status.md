@@ -57,7 +57,7 @@
 
 - md2:
    - [ ] importer
-      - [ ] with extention, 80%
+      - [x] with extention
       - [ ] extention-less
 - md5:
    - [ ] importer
