@@ -2,13 +2,13 @@ From now on,
 Assimp in C++ is referred to as C++
 Assimp Kotlin is referred to as Kotlin
 
-#In general
-##Matrices
+# In general
+## Matrices
 Matrices are column-based in Kotlin and row-based in C++. Furthermore, Kotlin identifiers of Matrix components (a0, b2, etc.) starts counting at 0, C++ starts counting at 1. 
 When porting the code, this means that you should first decrease all numbers: a1 becomes a0, d4 becomes d3.
 After this, you should swap rows and columns. This means that a1 becomes b0, because 'a' translates to 0, and 1 translates to 'b'.
 
-##Material system
+## Material system
 TODO
 
 # mesh
