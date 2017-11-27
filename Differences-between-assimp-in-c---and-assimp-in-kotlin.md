@@ -22,10 +22,10 @@ TODO
 `* [texture coordinate id][vertex][texture coordinate components]*/`
 `var textureCoords: MutableList<MutableList<FloatArray>> = mutableListOf(),`
 
-FloatArray represents a structure that is similar to C++'s AiVector3D.
-However, in contrast to C++, Kotlin is not limited to a max of 4 Dimensional arrays.
-C++ substitutes `0.0F` for the z component of an AiVector3D if `textureCoords[n]` is two dimensional.
-C++ substitutes `0.0F` for the y, and z component of an AiVector3D if `textureCoords[n]` is one dimensional.
-Kotlin does not substitute. The size of the FloatArray indicates the amount of dimensions.
-This means that you should look out for the use of a hardcoded 0.0F in for example: `AiVector3D(x, y-1, 0.0F)`
-It should be removed in the Kotlin code when you are porting the code.
+FloatArray represents a structure that is similar to C++'s AiVector3D.  
+However, in contrast to C++, Kotlin is not limited to a max of 4 Dimensional arrays.  
+C++ substitutes `0.0F` for the z component of an AiVector3D if `textureCoords[n]` is two dimensional.  
+C++ substitutes `0.0F` for the y, and z component of an AiVector3D if `textureCoords[n]` is one dimensional.  
+Kotlin does not substitute. The size of the FloatArray indicates the amount of dimensions.  
+This means that you should look out for the use of a hardcoded 0.0F in for example: `AiVector3D(x, y-1, 0.0F)`  
+It should be removed in the Kotlin code when you are porting the code.  
