@@ -15,6 +15,18 @@ TODO
 ## AiMesh
 ### textureCoords
 
+When you are porting from C++ to Kotlin, you should remove hardcoded `0.0F` whenever an vector is added to textureCoords.
+The `0.0F` indicates there is no valid value for that component of the vector.  
+Kotlin uses a FloatArray instead of AiVector3D.  
+Example:  
+
+C++ code:  
+`mesh->mTextureCoords[e][newIndex] = aiVector3D( tex.x, 1.0f - tex.y, 0.0f);`  
+
+Kotlin code:  
+`mesh.textureCoords[e][newIndex] = arrayOf(tex.x, 1.0f - tex.y)`  
+
+
 `/** Vertex texture coords, also known as UV channels.`  
 `* A mesh may contain 0 to AI_MAX_NUMBER_OF_TEXTURECOORDS per vertex. NULL if not present. The array is`  
 `* numVertices in size. mNumUVComponents is not used.`  
