@@ -15,12 +15,12 @@ TODO
 ## AiMesh
 ### textureCoords
 
-`/** Vertex texture coords, also known as UV channels.`
-`* A mesh may contain 0 to AI_MAX_NUMBER_OF_TEXTURECOORDS per vertex. NULL if not present. The array is`
-`* numVertices in size. mNumUVComponents is not used.`
-`* This is the order:`
-`* [texture coordinate id][vertex][texture coordinate components]*/`
-`var textureCoords: MutableList<MutableList<FloatArray>> = mutableListOf(),`
+`/** Vertex texture coords, also known as UV channels.`  
+`* A mesh may contain 0 to AI_MAX_NUMBER_OF_TEXTURECOORDS per vertex. NULL if not present. The array is`  
+`* numVertices in size. mNumUVComponents is not used.`  
+`* This is the order:`  
+`* [texture coordinate id][vertex][texture coordinate components]*/`  
+`var textureCoords: MutableList<MutableList<FloatArray>> = mutableListOf(),`  
 
 FloatArray represents a structure that is similar to C++'s AiVector3D.  
 However, in contrast to C++, Kotlin is not limited to a max of 4 Dimensional arrays.  
