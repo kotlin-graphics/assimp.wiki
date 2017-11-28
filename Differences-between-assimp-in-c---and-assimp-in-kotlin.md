@@ -1,6 +1,6 @@
-From now on,
-Assimp in C++ is referred to as C++
-Assimp Kotlin is referred to as Kotlin
+From now on,  
+- Assimp in C++ is referred to as C++  
+- Assimp Kotlin is referred to as Kotlin  
 
 # In general
 ## Matrices
