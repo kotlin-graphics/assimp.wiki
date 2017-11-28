@@ -17,7 +17,7 @@ TODO
 
 When you are porting from C++ to Kotlin, you should remove hardcoded `0.0F` whenever an vector is added to textureCoords.
 The `0.0F` indicates there is no valid value for that component of the vector.  
-Kotlin uses a FloatArray instead of AiVector3D.  
+Kotlin uses a FloatArray instead of AiVector3D. Therefore, you should ignore the hardcoded value.  
 Example:  
 
 C++ code:  
@@ -26,18 +26,9 @@ C++ code:
 Kotlin code:  
 `mesh.textureCoords[e][newIndex] = arrayOf(tex.x, 1.0f - tex.y)`  
 
-
-`/** Vertex texture coords, also known as UV channels.`  
-`* A mesh may contain 0 to AI_MAX_NUMBER_OF_TEXTURECOORDS per vertex. NULL if not present. The array is`  
-`* numVertices in size. mNumUVComponents is not used.`  
-`* This is the order:`  
-`* [texture coordinate id][vertex][texture coordinate components]*/`  
-`var textureCoords: MutableList<MutableList<FloatArray>> = mutableListOf(),`  
-
-FloatArray represents a structure that is similar to C++'s AiVector3D.  
-However, in contrast to C++, Kotlin is not limited to a max of 4 Dimensional arrays.  
-C++ substitutes `0.0F` for the z component of an AiVector3D if `textureCoords[n]` is two dimensional.  
-C++ substitutes `0.0F` for the y, and z component of an AiVector3D if `textureCoords[n]` is one dimensional.  
-Kotlin does not substitute. The size of the FloatArray indicates the amount of dimensions.  
-This means that you should look out for the use of a hardcoded 0.0F in for example: `AiVector3D(x, y-1, 0.0F)`  
-It should be removed in the Kotlin code when you are porting the code.  
+**Detailed explanation**
+Kotlin's FloatArray represents a structure that is similar to C++'s AiVector3D.
+However, in contrast to C++, Kotlin is not limited to 4 Dimensional arrays.
+If `textureCoords[n]` is two dimensional, C++ sets `0.0F` for the `z` component of an `AiVector3D`.
+If `textureCoords[n]` is one dimensional, C++ sets `0.0F` for the `y`, and `z` component of an `AiVector3D`.
+Kotlin does not set these dummy values that are ignored. The size of the FloatArray indicates the amount of dimensions.  
