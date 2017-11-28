@@ -26,7 +26,7 @@ C++ code:
 Kotlin code:  
 `mesh.textureCoords[e][newIndex] = arrayOf(tex.x, 1.0f - tex.y)`  
 
-**Detailed explanation**
+**Detailed explanation**  
 Kotlin's FloatArray represents a structure that is similar to C++'s AiVector3D.
 However, in contrast to C++, Kotlin is not limited to 4 Dimensional arrays.
 If `textureCoords[n]` is two dimensional, C++ sets `0.0F` for the `z` component of an `AiVector3D`.
