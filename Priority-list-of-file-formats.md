@@ -1,7 +1,7 @@
 ### Welcome to the assimp wish list:
 
 
-- ~~Wavefront, `.obj~~
+- ~~Wavefront, `.obj`~~
 - ~~PLY, `.ply`~~
 - ~~Collada, `.dae`~~
 - ~~MD2, `.md2`~~
