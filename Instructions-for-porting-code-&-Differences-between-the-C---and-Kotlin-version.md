@@ -38,11 +38,11 @@ Kotlin does not set these dummy values that are ignored. The size of the FloatAr
 
 To convert:
 
-`unsigned int n = 0; n < mesh.numVertices; ++n`
+`for(unsigned int n = 0; n < mesh.numVertices; ++n)`
 
 To:
 
-`n in 0 until mesh.numVertices`
+`for(n in 0 until mesh.numVertices)`
 
 You can use the following regular expression:
 
