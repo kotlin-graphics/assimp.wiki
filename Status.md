@@ -32,6 +32,9 @@
 - assbin:
    - [x] importer
    - [ ] exporter
+- assxml:
+   - [ ] importer
+   - [x] exporter
 - stl:
    - [ ] importer
       - [x] with extention
@@ -67,7 +70,8 @@
    - [ ] importer
       - [ ] with extention
       - [ ] extention-less
-
+- x:
+   - [x] importer
 
 # Post-processing:
 - [ ] CalcTangentSpace
