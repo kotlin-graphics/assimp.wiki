@@ -31,4 +31,37 @@ Kotlin's FloatArray represents a structure that is similar to C++'s AiVector3D.
 However, in contrast to C++, Kotlin is not limited to 4 Dimensional arrays.
 If `textureCoords[n]` is two dimensional, C++ sets `0.0F` for the `z` component of an `AiVector3D`.
 If `textureCoords[n]` is one dimensional, C++ sets `0.0F` for the `y`, and `z` component of an `AiVector3D`.
-Kotlin does not set these dummy values that are ignored. The size of the FloatArray indicates the amount of dimensions.  
+Kotlin does not set these dummy values that are ignored. The size of the FloatArray indicates the amount of dimensions. 
+
+#  Regular expressions 
+## For-loops
+
+To convert:
+
+`unsigned int n = 0; n < mesh.numVertices; ++n`
+
+To:
+
+`n in 0 until mesh.numVertices`
+
+You can use the following regular expression:
+
+Find: `[a-z ]+\s+([a-z])\s*=\s*([0-9]);\s*[a-z]\s*<\s*([a-zA-Z_\.]+);\s*(\+\+[a-z])|([a-z]\+\+)`
+
+Replace: `$1 in $2 until $3`
+
+## Properties
+
+To convert:
+
+`scene.mNumTextures`
+
+To:
+
+`scene.numTextures`
+
+You can use the following regular expression:
+
+Find: `\.m([A-Z])([a-zA-Z]+)`
+
+Replace: `.\l$1$2`  
