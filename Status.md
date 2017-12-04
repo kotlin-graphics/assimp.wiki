@@ -36,40 +36,29 @@
    - [ ] importer
    - [x] exporter
 - stl:
-   - [ ] importer
-      - [x] with extention
-      - [ ] extention-less
+   - [x] importer (with extension)
    - [ ] exporter
 - obj, Wavefront
-   - [ ] importer
-      - [x] with extention
-      - [ ] extention-less
+   - [x] importer (with extension)
    - [ ] exporter
 
 - ply:
-   - [ ] importer
-      - [x] with extention
-      - [ ] extention-less
+   - [x] importer (with extension)
    - [ ] exporter
 
 - dae, Collada:
-   - [ ] importer
-      - [x] with extention
-      - [ ] extention-less
+   - [x] importer (with extension)
    - [ ] exporter
 
 - md2:
-   - [ ] importer
-      - [x] with extention
-      - [ ] extention-less
+   - [x] importer (with extension)
+
 - md5:
-   - [ ] importer
-      - [ ] with extention
-      - [ ] extention-less
+   - [ ] importer _in progress_
+
 - fbx:
-   - [ ] importer
-      - [ ] with extention
-      - [ ] extention-less
+   - [ ] importer _in progress_
+
 - x:
    - [x] importer
 
