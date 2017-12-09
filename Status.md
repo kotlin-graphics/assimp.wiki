@@ -54,7 +54,7 @@
    - [x] importer (with extension)
 
 - md5:
-   - [ ] importer _in progress_
+   - [x] importer (with extension)
 
 - fbx:
    - [ ] importer _in progress_
