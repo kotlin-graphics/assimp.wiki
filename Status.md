@@ -83,7 +83,7 @@
 - [ ] GenUVCoords
 - [ ] TransformUVCoords
 - [ ] FindInstances
-- [ ] OptimizeMeshes
+- [x] OptimizeMeshes
 - [ ] OptimizeGraph
 - [ ] FlipUVs
 - [ ] FlipWindingOrder
