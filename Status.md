@@ -36,7 +36,7 @@
    - [ ] importer
    - [x] exporter
 - FBX:
-   - [-] importer
+   - [ ] importer
       - [x] binary
    - [ ] exporter
 - stl:
