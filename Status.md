@@ -35,6 +35,10 @@
 - assxml:
    - [ ] importer
    - [x] exporter
+- FBX:
+   - [-] importer
+      - [x] binary
+   - [ ] exporter
 - stl:
    - [x] importer (with extension)
    - [ ] exporter
@@ -55,9 +59,6 @@
 
 - md5:
    - [x] importer (with extension)
-
-- fbx:
-   - [ ] importer _in progress_
 
 - x:
    - [x] importer
