@@ -42,7 +42,6 @@
    - [x] importer (with extension)
       - [x] binary
       - [x] ascii
-   - [ ] exporter
 - md2:
    - [x] importer (with extension)
 - md5:
