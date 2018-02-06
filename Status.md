@@ -36,7 +36,7 @@
    - [ ] importer
    - [x] exporter
 - FBX:
-   - [ ] importer (with extension)
+   - [x] importer (with extension)
       - [x] binary
       - [x] ascii
    - [ ] exporter
