@@ -35,33 +35,28 @@
 - assxml:
    - [ ] importer
    - [x] exporter
-- FBX:
+- dae, Collada:
+   - [x] importer (with extension)
+   - [ ] exporter
+- fbx:
    - [x] importer (with extension)
       - [x] binary
       - [x] ascii
    - [ ] exporter
-- stl:
+- md2:
    - [x] importer (with extension)
-   - [ ] exporter
+- md5:
+   - [x] importer (with extension)
 - obj, Wavefront
    - [x] importer (with extension)
    - [ ] exporter
-
 - ply:
    - [x] importer (with extension)
    - [ ] exporter
-
-- dae, Collada:
+- stl:
    - [x] importer (with extension)
    - [ ] exporter
-
-- md2:
-   - [x] importer (with extension)
-
-- md5:
-   - [x] importer (with extension)
-
-- x:
+- x, DirectX:
    - [x] importer
 
 # Post-processing:
