@@ -61,8 +61,8 @@
 # Post-processing:
 - [ ] CalcTangentSpace
 - [ ] JoinIdenticalVertices
-- [ ] MakeLeftHanded
-- [ ] Triangulate
+- [x] MakeLeftHanded
+- [x] Triangulate
 - [ ] RemoveComponent
 - [ ] GenNormals
 - [ ] GenSmoothNormals
@@ -81,7 +81,7 @@
 - [ ] FindInstances
 - [x] OptimizeMeshes
 - [ ] OptimizeGraph
-- [ ] FlipUVs
-- [ ] FlipWindingOrder
+- [x] FlipUVs
+- [x] FlipWindingOrder
 - [ ] SplitByBoneCount
 - [ ] Debone
