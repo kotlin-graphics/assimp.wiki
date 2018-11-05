@@ -8,4 +8,4 @@
 - ~~MD3, `.md3`~~
 - ~~MD5, `.md5anim`, `.md5mesh`~~
 - ~~FBX, `.fbx`~~
-- Blender, .blend
+- Blender, `.blend`
